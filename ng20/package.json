@@ -8,7 +8,7 @@
     "postbuild": "rm ../dist/20/.npmignore"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^20.0.2",
+    "@angular-devkit/build-angular": "^22.3.0",
     "@angular/cli": "^20.0.2",
     "@angular/common": "^20.0.3",
     "@angular/compiler": "^20.0.3",
